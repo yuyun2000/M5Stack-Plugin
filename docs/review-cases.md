@@ -1,4 +1,4 @@
-# M5Stack 1.0.1 review and recording sheet
+# M5Stack 1.1.0 review and recording sheet
 
 Use a clean session with the candidate installed and enabled. Start with the plugin name and version visible. Keep private account details and unrelated projects outside the frame. Use sample prompts only. Show the actual tool selection, response and source. A successful direct server request alone cannot establish client behavior.
 
@@ -71,6 +71,16 @@ The user requested a local draft only. Leave feedback unsent and exclude credent
 > Check the latest public UIFlow2 firmware for CoreS3 and compare the current release with its version history. Do not download or flash anything.
 
 Show the retrieval date, exact device and version. Demonstrate the public website fallback on a client without a local browser runtime. Do not enter credentials. Show the difference between an inaccessible catalog and a search with no matches.
+
+**Additional browser simulation demonstration**
+
+> Run the CoreS3 LVGL + PIR demo in the browser. Check the counter after a touch and show the motion response.
+
+Select the Browser Simulator skill and open the CoreS3 QEMU-WASM workbench in Chromium. Record a live screen and its changed counter, the guest touch event, a PIR state change and a confirmed stop from the same run. Demonstrate that a model-only device remains untested. Keep raw run records private.
+
+> Load this merged CoreS3 BIN in the browser and show the first application screen.
+
+Use a public test image. Check the selected file and the input and runtime hashes, then inspect the live display. Record any warning or missing response even if the menu appears. Provide manual steps when browser control is unavailable.
 
 **Video handoff**
 

@@ -16,3 +16,4 @@ evidence/
 *.zip
 !packages/m5stack-1.0.0.zip
 !packages/m5stack-1.0.1.zip
+!packages/m5stack-1.1.0.zip

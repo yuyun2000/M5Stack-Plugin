@@ -1,7 +1,7 @@
 {
   "name": "m5stack",
-  "version": "1.0.1",
-  "description": "Look up M5Stack hardware, plan a project and write UIFlow2 MicroPython with documented APIs.",
+  "version": "1.1.0",
+  "description": "Look up M5Stack hardware, write UIFlow2 MicroPython, find public firmware and test compatible images in a browser.",
   "author": {
     "name": "M5Stack",
     "url": "https://m5stack.com/"
@@ -13,14 +13,16 @@
     "uiflow2",
     "esp32",
     "micropython",
-    "m5burner"
+    "m5burner",
+    "simulator",
+    "firmware"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "M5Stack",
     "shortDescription": "Build with M5Stack hardware",
-    "longDescription": "Find the right pins for a sensor, compare boards and troubleshoot wiring using M5Stack documentation. Write UIFlow2 MicroPython and adapt a dashboard to your display. Check public firmware in M5Burner. Automated catalog searches require Python, Playwright and a browser. You can also check the catalog on the web. The plugin does not flash devices. M5Stack may log queries and questions. Feedback goes to human reviewers when you approve it.",
+    "longDescription": "Check wiring, compare boards and troubleshoot with M5Stack documentation. Write UIFlow2 MicroPython and design displays. Find public firmware in M5Burner. Automated searches use Python, Playwright and a browser. Run compatible firmware in the GitHub Pages simulator with desktop Chromium. The plugin does not flash hardware. M5Stack may log queries and questions. Feedback goes to human reviewers when you approve it.",
     "developerName": "M5Stack",
     "category": "Developer Tools",
     "capabilities": [
@@ -29,6 +31,7 @@
       "Write UIFlow2 code",
       "Design embedded displays",
       "Check public firmware",
+      "Test firmware in Chromium",
       "Submit approved feedback"
     ],
     "websiteURL": "https://docs.m5stack.com/en/start",
@@ -102,11 +105,11 @@
         "commerce_description": "This developer tool does not take orders or payments."
       },
       "publication": {
-        "release_notes": "Use the M5Stack mark in light and dark themes and distinguish all four skills with dedicated icons.",
+        "release_notes": "Run compatible firmware and UIFlow2 examples on virtual M5Stack boards in Chromium. Check boot, display and input separately.",
         "translations": {
           "zh-CN": {
             "subtitle": "查询硬件资料，编写 UIFlow2 应用",
-            "description": "查阅 M5Stack 文档，核对引脚、比较主控并排查接线问题。编写 UIFlow2 MicroPython 程序并设计屏幕界面。可在 M5Burner 网页核对公开固件。自动查询需要 Python、Playwright 和浏览器。插件不烧录设备。M5Stack 可能记录查询和问题，经你授权的反馈会进入人工评估。"
+            "description": "查阅 M5Stack 文档，核对引脚、比较主控并排查接线问题。编写 UIFlow2 MicroPython 程序并设计屏幕界面。在 M5Burner 查找公开固件，自动查询需要 Python、Playwright 和浏览器。在桌面 Chromium 中通过 GitHub Pages 模拟器测试兼容固件，不烧录实物。M5Stack 可能记录查询和问题，经你授权的反馈会进入人工评估。"
           }
         }
       }

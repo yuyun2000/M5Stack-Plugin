@@ -70,6 +70,22 @@
         "Add skill-specific icons and Codex display metadata to the plugin package."
       ],
       "sourceRetrievedOn": "2026-12-23"
+    },
+    {
+      "name": "m5stack-browser-simulator",
+      "source": "https://github.com/m5agent/m5stack-esp-emulator/tree/81617926b34cd0f931d83762d00c9de66ef641cd/skills/m5stack-browser-simulator",
+      "sourceCommit": "81617926b34cd0f931d83762d00c9de66ef641cd",
+      "sourceFileCount": 2,
+      "sourceSizeBytes": 5277,
+      "sourceContentSha256": "509940eb425b82a34212fe922afe06af15ac13256f10293828c288204e04756d",
+      "publishedFileCount": 5,
+      "publishedContentSha256": "8d99758d63eefa3d948600e2fbf8b12e524e43557ca4fa4a2a80357801250f7d",
+      "publicAdjustments": [
+        "Use English instructions with matching workbench labels. Select QEMU-WASM before choosing the image and verify the loaded firmware after reloads.",
+        "Separate catalog lookup, browser testing and MicroPython execution. Preserve unknown readiness and report observed guest behavior.",
+        "Include the upstream MIT license, dedicated icons and Codex display metadata."
+      ],
+      "sourceRetrievedOn": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,7 @@
+interface:
+  display_name: "M5Stack Browser Simulator"
+  short_description: "Test firmware and inspect virtual M5Stack displays"
+  icon_small: "./assets/icon-small.png"
+  icon_large: "./assets/icon-large.png"
+  brand_color: "#B74B19"
+  default_prompt: "Use $m5stack-browser-simulator to run the CoreS3 LVGL and PIR demo and check touch and motion on screen."

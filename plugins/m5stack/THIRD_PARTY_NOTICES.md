@@ -27,3 +27,10 @@ logos remain the property of their respective owners.
 The plugin icons use the symbol from the color and white versions of the
 [M5Stack brand assets](https://www.m5stack.com/brand-guidelines).
 The M5Stack mark remains subject to the owner's trademark rights.
+
+## Browser Simulator
+
+The [Browser Simulator skill](https://github.com/m5agent/m5stack-esp-emulator/tree/81617926b34cd0f931d83762d00c9de66ef641cd/skills/m5stack-browser-simulator) is adapted from m5agent/m5stack-esp-emulator,
+Copyright (c) 2026 m5agent contributors. The [original MIT license](skills/m5stack-browser-simulator/LICENSE)
+is included. The GitHub Pages workbench, emulator, ROMs and firmware are external
+resources with their own terms.

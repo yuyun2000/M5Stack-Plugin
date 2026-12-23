@@ -9,7 +9,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PLUGIN = ROOT / "plugins/m5stack"
-SKILLS = {"m5stack-assistant", "m5stack-firmware-query", "uiflow2-coder", "uiflow2-ui-designer"}
+SKILLS = {
+    "m5stack-assistant", "m5stack-browser-simulator", "m5stack-firmware-query",
+    "uiflow2-coder", "uiflow2-ui-designer",
+}
 FIXED_DATE = (2026, 10, 8, 0, 0, 0)
 
 
@@ -36,15 +39,16 @@ def sources():
     cases = manifest["extensions"]["com.openai"]["review"]["test_cases"]
     require(len(cases["positive"]) == 5 and len(cases["negative"]) == 3, "Check review cases")
     lock = json.loads((PLUGIN / "skills-lock.json").read_text("utf-8"))["skills"]
-    require(len(lock) == 4 and {s["name"] for s in lock} == SKILLS, "Check skill names")
+    require(len(lock) == len(SKILLS) and {s["name"] for s in lock} == SKILLS, "Check skill names")
     allowed = {".codex-plugin/plugin.json", ".mcp.json", "LICENSE", "README.md",
                "THIRD_PARTY_NOTICES.md", "skills-lock.json",
-               "licenses/uiflow-micropython-MIT.txt"}
+               "licenses/uiflow-micropython-MIT.txt", "skills/m5stack-browser-simulator/LICENSE"}
     for field in ("logo", "logoDark", "composerIcon", "composerIconDark"):
         asset = manifest["interface"][field]
         require(re.fullmatch(r"\./assets/[a-z0-9-]+\.png", asset), field)
         allowed.add(asset[2:])
     for skill in SKILLS:
+        allowed.add(f"skills/{skill}/agents/openai.yaml")
         for size in ("small", "large"):
             allowed.add(f"skills/{skill}/assets/icon-{size}.png")
     files = {}

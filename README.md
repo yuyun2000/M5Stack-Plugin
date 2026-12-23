@@ -1,8 +1,8 @@
 # M5Stack for Codex
 
-[简体中文](docs/README.zh-CN.md) · [Download the 1.0.1 candidate](packages/m5stack-1.0.1.zip?raw=true) · [SHA-256](packages/SHA256SUMS.txt)
+[简体中文](docs/README.zh-CN.md) · [Download the 1.1.0 candidate](packages/m5stack-1.1.0.zip?raw=true) · [SHA-256](packages/SHA256SUMS.txt)
 
-Check the wiring for a sensor, compare boards, write UIFlow2 MicroPython and look up public firmware. This repository contains a release candidate for the OpenAI plugin directory. Directory review and publication are pending.
+Check the wiring for a sensor, compare boards, write UIFlow2 MicroPython, find public firmware and test compatible images in a browser. This repository contains a release candidate for the OpenAI plugin directory. Directory review and publication are pending.
 
 ## Try it locally
 
@@ -22,10 +22,13 @@ Start a new session and try one of these prompts.
 | [UIFlow2 Coder](plugins/m5stack/skills/uiflow2-coder/SKILL.md) | Write a minimal UIFlow2 MicroPython example to draw Hello on CoreS3. |
 | [UIFlow2 UI Designer](plugins/m5stack/skills/uiflow2-ui-designer/SKILL.md) | Design a CoreS3 dashboard with two simulated readings. Check the layout. |
 | [Firmware Query](plugins/m5stack/skills/m5stack-firmware-query/SKILL.md) | Find the current public UIFlow2 version for CoreS3 and check its version history. |
+| [Browser Simulator](plugins/m5stack/skills/m5stack-browser-simulator/SKILL.md) | Run the CoreS3 LVGL + PIR demo in the browser. Check the counter after a touch and show the motion response. |
 
 The [remote MCP](plugins/m5stack/.mcp.json) supports documentation search, engineering answers and feedback for human review. Queries and questions may be logged. Omit secrets and personal information. Send feedback only after the user approves the report.
 
 Automated firmware queries require Python 3.10+, Playwright and Chrome or Chromium. See the [setup instructions](plugins/m5stack/skills/m5stack-firmware-query/SKILL.md#setup-and-availability) or check [M5Burner](https://burner.m5stack.com/firmwares) in a browser. The helper reads public catalog data and leaves device firmware unchanged.
+
+Open the [CoreS3 simulator](https://m5agent.github.io/m5stack-esp-emulator/?engine=qemu-wasm&device=cores3&autostart=0) in desktop Chromium. Choose the exact board and the browser-local runtime before selecting a compatible merged BIN. The public page can read the file you select. Use an image suitable for that site. If the client lacks browser control, follow the manual steps and treat execution as unverified. Virtual results cover the tested image and runtime only.
 
 ## Verify the candidate
 
