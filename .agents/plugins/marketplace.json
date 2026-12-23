@@ -1,0 +1,20 @@
+{
+  "name": "m5stack-dev",
+  "interface": {
+    "displayName": "M5Stack developer tools"
+  },
+  "plugins": [
+    {
+      "name": "m5stack",
+      "source": {
+        "source": "local",
+        "path": "./plugins/m5stack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

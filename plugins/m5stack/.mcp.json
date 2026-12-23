@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "m5stack-docs": {
+      "url": "https://mcp.m5stack.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
+  }
+}

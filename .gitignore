@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.pid
+*.pem
+*.key
+config.json
+dist/
+node_modules/
+evidence/
+*.bin
+*.zip
+!packages/m5stack-1.0.0.zip

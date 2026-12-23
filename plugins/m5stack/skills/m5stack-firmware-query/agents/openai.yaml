@@ -1,0 +1,7 @@
+interface:
+  display_name: "M5Stack Firmware Query"
+  short_description: "Find public M5Burner firmware by device, feature or version"
+  default_prompt: "Use $m5stack-firmware-query to query public M5Stack firmware data by keyword, device, category, functional intent, version, or ranking."
+
+policy:
+  allow_implicit_invocation: true
