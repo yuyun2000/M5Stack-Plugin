@@ -11,11 +11,12 @@
       "sourceSizeBytes": 2744988,
       "sourceArchiveSha256": "135cc5e93810f701ca03c1469c153fb68dc78be2f8a93f852068d90740f9a67d",
       "sourceContentSha256": "3ab9d479793d558c3ea5fe08907c2cdc3e79b03850447468f56ab4725c19c26b",
-      "publishedFileCount": 404,
-      "publishedContentSha256": "8334af01eb1ffc886a82c8eb65c3126c498e6e8c6351bff895d457064cc1316d",
+      "publishedFileCount": 407,
+      "publishedContentSha256": "e09a0b61ed65a4cfd65febe136f0daae43475df901312dde32c9d7c820a6644d",
       "publicAdjustments": [
         "Include the MIT license and English instructions. Reply in the user’s language.",
-        "Refresh the document index, preserve the measured display orientation in guidance and remove an unavailable download link. Record the virtual LVGL display limitation."
+        "Refresh the document index, preserve the measured display orientation in guidance and remove an unavailable download link. Record the virtual LVGL display limitation.",
+        "Add skill-specific icons and Codex display metadata to the plugin package."
       ],
       "sourceRetrievedOn": "2026-12-23"
     },
@@ -27,11 +28,12 @@
       "sourceSizeBytes": 110207,
       "sourceArchiveSha256": "c440e9df4a09e58b5dcbff27d552f90148198db3cbabff54b6119043941e4e3a",
       "sourceContentSha256": "31ab97ac27bf64631edc0a67efa75dbf3b4beb9dc9999a18c7e6fe8d4e69047b",
-      "publishedFileCount": 8,
-      "publishedContentSha256": "3a5ddd0f15a75682a41307c5e0ab717c01eb13269ddcd868e25178e37f074c8a",
+      "publishedFileCount": 10,
+      "publishedContentSha256": "5af5f0a3bab62780e1d39b4012d487eea2444df1de34bed1dd9714347b9e7984",
       "publicAdjustments": [
         "Keep 13 public queries and browser verification. Preserve two legacy commands on compatible GET deployments only.",
-        "Avoid exposing browser launch logs. Document installation consent and manual fallback."
+        "Avoid exposing browser launch logs. Document installation consent and manual fallback.",
+        "Add skill-specific icons and Codex display metadata to the plugin package."
       ],
       "sourceRetrievedOn": "2026-12-23"
     },
@@ -43,11 +45,12 @@
       "sourceSizeBytes": 164853,
       "sourceArchiveSha256": "391423fe183729243d9c9ee24600f79b4ab30fe92ad7b42d6da842a40af7aab0",
       "sourceContentSha256": "09b621958fb75c9a3cf9ba5218e0d128d4ceff1a5278711778b499bd91c084ff",
-      "publishedFileCount": 29,
-      "publishedContentSha256": "2115c7b01b0acbaa00bb666e3cc4099f7aeadd260491036307e50cda1aa61e71",
+      "publishedFileCount": 32,
+      "publishedContentSha256": "c9a567c213474790668e27e359b30c4411954c67afd706f75ca0d7d71a383f15",
       "publicAdjustments": [
         "Include the MIT license and English instructions. Reply in the user’s language.",
-        "Merge the updated layout guidance and 17 examples with English operating instructions."
+        "Merge the updated layout guidance and 17 examples with English operating instructions.",
+        "Add skill-specific icons and Codex display metadata to the plugin package."
       ],
       "sourceRetrievedOn": "2026-12-23"
     },
@@ -59,11 +62,12 @@
       "sourceSizeBytes": 28291,
       "sourceArchiveSha256": "95ad6d96e29802e832c8853c99e268d3fed7e0bc34f51847868a3789aa16be99",
       "sourceContentSha256": "80aef5cdb8197269f27254a53e2d95787b62b5d406270a183212deea786ec25f",
-      "publishedFileCount": 7,
-      "publishedContentSha256": "7f120215d6721055a1a6ff1eca6c6eaa0b3757da1cb7ffaef04a47f14f6a8715",
+      "publishedFileCount": 10,
+      "publishedContentSha256": "1a1053c7137b0daed2a8ffb5893811237fa9b5686c02ed68ae425c458e837b98",
       "publicAdjustments": [
         "Include the MIT license and English instructions. Reply in the user’s language.",
-        "Merge streaming UTF-8 decoding with complete SSE events, pagination and explicit failures."
+        "Merge streaming UTF-8 decoding with complete SSE events, pagination and explicit failures.",
+        "Add skill-specific icons and Codex display metadata to the plugin package."
       ],
       "sourceRetrievedOn": "2026-12-23"
     }

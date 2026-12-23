@@ -1,6 +1,6 @@
 # M5Stack 插件
 
-[English](../README.md) · [下载 1.0.0 候选包](../packages/m5stack-1.0.0.zip?raw=true) · [校验值](../packages/SHA256SUMS.txt)
+[English](../README.md) · [下载 1.0.1 候选包](../packages/m5stack-1.0.1.zip?raw=true) · [校验值](../packages/SHA256SUMS.txt)
 
 插件汇集硬件文档检索、开发答疑、UIFlow2 编程和屏幕设计，以及 M5Burner 公开固件查询。当前为目录提交候选版本，尚未在 OpenAI 插件目录发布。
 

@@ -38,8 +38,15 @@ def sources():
     lock = json.loads((PLUGIN / "skills-lock.json").read_text("utf-8"))["skills"]
     require(len(lock) == 4 and {s["name"] for s in lock} == SKILLS, "Check skill names")
     allowed = {".codex-plugin/plugin.json", ".mcp.json", "LICENSE", "README.md",
-               "THIRD_PARTY_NOTICES.md", "skills-lock.json", "assets/plugin-icon.png",
+               "THIRD_PARTY_NOTICES.md", "skills-lock.json",
                "licenses/uiflow-micropython-MIT.txt"}
+    for field in ("logo", "logoDark", "composerIcon", "composerIconDark"):
+        asset = manifest["interface"][field]
+        require(re.fullmatch(r"\./assets/[a-z0-9-]+\.png", asset), field)
+        allowed.add(asset[2:])
+    for skill in SKILLS:
+        for size in ("small", "large"):
+            allowed.add(f"skills/{skill}/assets/icon-{size}.png")
     files = {}
     for path in sorted(PLUGIN.rglob("*")):
         rel = path.relative_to(PLUGIN).as_posix()

@@ -1,0 +1,7 @@
+interface:
+  display_name: "UIFlow2 UI Designer"
+  short_description: "Design layouts for M5Stack displays"
+  icon_small: "./assets/icon-small.png"
+  icon_large: "./assets/icon-large.png"
+  brand_color: "#6745B8"
+  default_prompt: "Use $uiflow2-ui-designer to design a CoreS3 dashboard with simulated temperature and humidity readings."

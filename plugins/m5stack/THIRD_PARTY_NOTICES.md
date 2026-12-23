@@ -23,3 +23,7 @@ External M5Burner firmware, linked images, remote API services, and other linked
 resources are not relicensed by this repository. Check their own terms and
 licenses before downloading, redistributing, or using them. M5Stack names and
 logos remain the property of their respective owners.
+
+The plugin icons use the symbol from the color and white versions of the
+[M5Stack brand assets](https://www.m5stack.com/brand-guidelines).
+The M5Stack mark remains subject to the owner's trademark rights.

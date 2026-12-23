@@ -1,6 +1,6 @@
 # M5Stack for Codex
 
-[简体中文](docs/README.zh-CN.md) · [Download the 1.0.0 candidate](packages/m5stack-1.0.0.zip?raw=true) · [SHA-256](packages/SHA256SUMS.txt)
+[简体中文](docs/README.zh-CN.md) · [Download the 1.0.1 candidate](packages/m5stack-1.0.1.zip?raw=true) · [SHA-256](packages/SHA256SUMS.txt)
 
 Check the wiring for a sensor, compare boards, write UIFlow2 MicroPython and look up public firmware. This repository contains a release candidate for the OpenAI plugin directory. Directory review and publication are pending.
 

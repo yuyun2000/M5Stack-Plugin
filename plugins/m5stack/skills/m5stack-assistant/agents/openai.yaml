@@ -1,0 +1,7 @@
+interface:
+  display_name: "M5Stack Assistant"
+  short_description: "Look up M5Stack specifications, wiring and APIs"
+  icon_small: "./assets/icon-small.png"
+  icon_large: "./assets/icon-large.png"
+  brand_color: "#0077C8"
+  default_prompt: "Use $m5stack-assistant to check the CoreS3 Port A pinout and cite the official documentation."

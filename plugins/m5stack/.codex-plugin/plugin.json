@@ -1,6 +1,6 @@
 {
   "name": "m5stack",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up M5Stack hardware, plan a project and write UIFlow2 MicroPython with documented APIs.",
   "author": {
     "name": "M5Stack",
@@ -40,10 +40,12 @@
       "Write a UIFlow2 dashboard for CoreS3 using two sample sensor readings.",
       "Help me check the latest public UIFlow2 firmware for CoreS3 in M5Burner."
     ],
-    "brandColor": "#C62828",
-    "brandColorDark": "#FF8D88",
-    "composerIcon": "./assets/plugin-icon.png",
-    "logo": "./assets/plugin-icon.png"
+    "brandColor": "#0077C8",
+    "brandColorDark": "#65BCFF",
+    "composerIcon": "./assets/m5stack-composer.png",
+    "logo": "./assets/m5stack.png",
+    "logoDark": "./assets/m5stack-dark.png",
+    "composerIconDark": "./assets/m5stack-composer.png"
   },
   "extensions": {
     "com.openai": {
@@ -100,7 +102,7 @@
         "commerce_description": "This developer tool does not take orders or payments."
       },
       "publication": {
-        "release_notes": "Initial release of M5Stack documentation search, engineering answers, authorized feedback, UIFlow2 coding and display design, and read-only public firmware discovery.",
+        "release_notes": "Use the M5Stack mark in light and dark themes and distinguish all four skills with dedicated icons.",
         "translations": {
           "zh-CN": {
             "subtitle": "查询硬件资料，编写 UIFlow2 应用",

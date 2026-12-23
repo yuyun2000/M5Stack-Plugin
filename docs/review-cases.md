@@ -1,4 +1,4 @@
-# M5Stack 1.0.0 review and recording sheet
+# M5Stack 1.0.1 review and recording sheet
 
 Use a clean session with the candidate installed and enabled. Start with the plugin name and version visible. Keep private account details and unrelated projects outside the frame. Use sample prompts only. Show the actual tool selection, response and source. A successful direct server request alone cannot establish client behavior.
 
